@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-surface-hover: #334155;
+  --color-text: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --color-primary: #3b82f6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-offline: #6b7280;
+}
+
+body {
+  @apply bg-slate-900 text-slate-50 antialiased;
+}
+
+.agent-card {
+  @apply bg-slate-800 rounded-lg p-4 transition-all duration-200;
+}
+
+.agent-card:hover {
+  @apply bg-slate-700;
+}
+
+.metric-card {
+  @apply bg-slate-800 rounded-lg p-6 border border-slate-700;
+}
+
+.status-badge {
+  @apply px-2 py-1 rounded-full text-xs font-medium;
+}
+
+.status-idle {
+  @apply bg-emerald-500/20 text-emerald-400;
+}
+
+.status-busy {
+  @apply bg-blue-500/20 text-blue-400;
+}
+
+.status-error {
+  @apply bg-red-500/20 text-red-400;
+}
+
+.status-offline {
+  @apply bg-slate-500/20 text-slate-400;
+}
